@@ -15,6 +15,5 @@ Open `index.html` in Chrome or Safari (it loads Three.js and fonts from a CDN, s
 - Swipe or click the arrows on touch screens
 - Speaker button (bottom-left): music on / off
 
-The slide data is sample/demo content.
 
 made in claude code fable 5.2 by kamil kolacek
